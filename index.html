@@ -3,7 +3,23 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>JKR Solutions | Dashboards · Automation · Software · Web · Media</title>
+<title>Website Design in Chennai from ₹4,000 | JKR Solutions</title>
+<meta name="description" content="Mobile-friendly business websites and online stores from ₹4,000, made in Chennai. Also dashboards, automation and custom software. Ask for a free quote on WhatsApp.">
+<link rel="canonical" href="https://www.jkrsolutions.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JKR Solutions">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://www.jkrsolutions.net/">
+<meta property="og:title" content="Website Design in Chennai from ₹4,000 | JKR Solutions">
+<meta property="og:description" content="Mobile-friendly business websites and online stores from ₹4,000, made in Chennai. Also dashboards, automation and custom software. Ask for a free quote on WhatsApp.">
+<meta property="og:image" content="https://www.jkrsolutions.net/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JKR Solutions: business websites from ₹4,000">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"JKR Solutions","url":"https://www.jkrsolutions.net/","image":"https://www.jkrsolutions.net/assets/og-image.jpg","telephone":"+917358182892","email":"jkrsolutions98@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"},"areaServed":"IN","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Website Design"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"BI Dashboards"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Workflow Automation"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom Software"}}]}
+</script>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
@@ -18,6 +34,12 @@ body{ font-family:'Manrope',sans-serif; background:var(--paper); color:#1C1814; 
 .font-display{ font-family:'Fraunces',serif; }
 .font-brand{ font-family:'Bahnschrift','Barlow Semi Condensed',sans-serif; font-stretch:semi-condensed; letter-spacing:.01em; }
 .brand-mark{ height:30px; width:auto; flex-shrink:0; display:block; fill:var(--bl); }
+
+/* ── FLOATING WHATSAPP ── */
+.wa-float{ position:fixed; right:20px; bottom:calc(20px + env(safe-area-inset-bottom,0px)); z-index:60; display:inline-flex; align-items:center; gap:9px; min-height:54px; padding:0 20px 0 17px; border-radius:9999px; background:#0B6B4F; color:#fff; font-size:15px; font-weight:700; text-decoration:none; box-shadow:0 8px 24px rgba(0,0,0,.32); transition:background .2s; }
+@media(max-width:767px){ .wa-float{ width:56px; height:56px; padding:0; justify-content:center; right:16px; } .wa-float span{ display:none; } }
+.wa-float:hover{ background:#095A42; }
+.wa-float:focus-visible{ outline:3px solid var(--bl); outline-offset:3px; }
 
 /* ── CASE STUDY ── */
 .cs-row{ display:grid; grid-template-columns:132px 1fr; gap:20px; align-items:start; padding-bottom:18px; margin-bottom:18px; border-bottom:1px solid rgba(28,24,20,.07); }
@@ -247,6 +269,7 @@ body{ font-family:'Manrope',sans-serif; background:var(--paper); color:#1C1814; 
 /* ── PRICING (LIGHT) ── */
 .ptab-btn{ cursor:pointer; padding:10px 20px; border-radius:9999px; font-size:13px; font-weight:700; border:0; background:transparent; color:var(--muted); transition:background .2s,color .2s; }
 .ptab-btn.active{ background:#1C1814; color:var(--paper); }
+@media(max-width:767px){ .ptab-bar{ display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px !important; width:100% !important; border-radius:20px !important; } .ptab-bar .ptab-btn{ padding:12px 4px; border-radius:14px; text-align:center; } }
 .ptab-pane{ display:none; }
 .ptab-pane.active{ display:block; }
 .pc-plain{ background:#FFFFFF; border:1px solid rgba(28,24,20,.1); border-radius:20px; padding:32px; }
@@ -362,7 +385,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
       <a href="#work" class="nav-link">Our Work</a>
       <a href="#process" class="nav-link">Process</a>
       <a href="#pricing" class="nav-link">Pricing</a>
-      <a href="#contact" class="btn-g px-5 py-2.5 rounded-full text-sm font-semibold">Get a Free Audit</a>
+      <a href="#contact" class="btn-g px-5 py-2.5 rounded-full text-sm font-semibold">Get a Free Quote</a>
     </div>
     <button id="menuBtn" class="burger md:hidden flex flex-col gap-1.5 p-2" aria-label="Menu" aria-expanded="false">
       <span class="w-6 h-0.5 transition-all"></span>
@@ -374,7 +397,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
     <a href="#work" class="ml-link" style="color:#4A443C;">Our Work</a>
     <a href="#process" class="ml-link" style="color:#4A443C;">Process</a>
     <a href="#pricing" class="ml-link" style="color:#4A443C;">Pricing</a>
-    <a href="#contact" class="ml-link btn-g px-5 py-3 rounded-full text-center">Get a Free Audit</a>
+    <a href="#contact" class="ml-link btn-g px-5 py-3 rounded-full text-center">Get a Free Quote</a>
   </div>
 </nav>
 
@@ -383,24 +406,24 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
   <canvas class="fx" data-fx="chaos"></canvas>
 
   <div class="max-w-6xl mx-auto px-6 md:px-10 py-28 md:py-36 relative z-10 w-full" style="pointer-events:none;">
-    <div class="max-w-2xl">
+    <div class="max-w-4xl">
       <div class="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full" style="border:1px solid rgba(212,162,76,.25);background:rgba(212,162,76,.08);">
         <span style="width:8px;height:8px;border-radius:50%;background:var(--bl);display:inline-block;"></span>
         <span style="color:var(--bl);font-size:13px;font-weight:700;letter-spacing:.06em;">CHENNAI · INDIA</span>
       </div>
 
-      <h1 class="font-display font-bold mb-8" style="font-size:clamp(3.2rem,8.5vw,7rem);color:var(--paper);line-height:1.0;letter-spacing:-0.02em;">
-        Build Smarter.<br>
-        <span class="gt" style="display:inline-block;">Scale Faster.</span>
+      <h1 class="font-display font-bold mb-8" style="font-size:clamp(2.9rem,7vw,5.8rem);color:var(--paper);line-height:1.0;letter-spacing:-0.02em;">
+        Business websites,<br>
+        <span class="gt" style="display:inline-block;padding-bottom:.18em;margin-bottom:-.18em;">done right.</span>
       </h1>
 
       <p style="font-size:1.1rem;color:rgba(250,247,242,.72);max-width:480px;line-height:1.75;margin-bottom:2.5rem;">
-        Dashboards, automation, websites, custom software, and media tools — we handle the technical heavy lifting so you can focus on growing.
+        Mobile-friendly websites for shops, workshops and service businesses, with a WhatsApp button so customers can reach you in one tap. From ₹4,000.
       </p>
 
       <div class="flex flex-wrap gap-4" style="pointer-events:auto;">
-        <a href="#contact" class="btn-g inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-base">Get a Free Audit →</a>
-        <a href="#work" class="btn-dark-o inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-base">See Our Work</a>
+        <a href="https://wa.me/917358182892?text=Hi%2C%20I%27d%20like%20a%20free%20website%20quote%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="btn-g inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-base">Get a Free Website Quote →</a>
+        <a href="#pricing" class="btn-dark-o inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-base">See Website Prices</a>
       </div>
     </div>
 
@@ -414,8 +437,8 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
         <div style="font-size:13px;color:rgba(250,247,242,.45);margin-top:4px;font-weight:600;">Products Built</div>
       </div>
       <div>
-        <div class="sv text-4xl font-bold" style="color:var(--bl);"><span class="counter" data-target="6">0</span></div>
-        <div style="font-size:13px;color:rgba(250,247,242,.45);margin-top:4px;font-weight:600;">Service Areas</div>
+        <div class="sv text-4xl font-bold" style="color:var(--bl);">₹4,000</div>
+        <div style="font-size:13px;color:rgba(250,247,242,.45);margin-top:4px;font-weight:600;">Websites From</div>
       </div>
       <div>
         <div class="sv text-4xl font-bold" style="color:var(--bl);">₹0</div>
@@ -428,11 +451,11 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
 <!-- ══ MARQUEE ══ -->
 <div style="background:var(--brass);padding:14px 0;overflow:hidden;" aria-hidden="true">
   <div class="mq-track" id="mqTrack">
+    <span style="color:#FAF7F2;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;">Website Design</span>
+    <span style="color:rgba(250,247,242,.4);font-size:18px;">◆</span>
     <span style="color:#FAF7F2;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;">BI Dashboards</span>
     <span style="color:rgba(250,247,242,.4);font-size:18px;">◆</span>
     <span style="color:#FAF7F2;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;">Workflow Automation</span>
-    <span style="color:rgba(250,247,242,.4);font-size:18px;">◆</span>
-    <span style="color:#FAF7F2;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;">Website Design</span>
     <span style="color:rgba(250,247,242,.4);font-size:18px;">◆</span>
     <span style="color:#FAF7F2;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;">Custom Software</span>
     <span style="color:rgba(250,247,242,.4);font-size:18px;">◆</span>
@@ -449,12 +472,22 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
     <div class="mb-16 reveal">
       <span class="badge badge-light mb-4">What We Do</span>
       <h2 class="font-display text-4xl md:text-5xl font-bold mb-4" style="color:#1C1814;">Six ways we grow<br>your business</h2>
-      <p style="color:var(--muted);max-width:480px;line-height:1.75;">From raw data to live dashboards, from manual tasks to zero-touch pipelines.</p>
+      <p style="color:var(--muted);max-width:480px;line-height:1.75;">Start with a website. Add dashboards, automation or custom software when you need them.</p>
     </div>
 
     <div class="grid md:grid-cols-2 gap-5 mb-5">
       <div class="svc-card p-8 reveal reveal-delay-1">
         <div class="svc-ghost">01</div>
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
+        <h3 class="font-display text-2xl font-bold mb-3" style="color:#1C1814;">Website Design</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:1.5rem;">Landing pages, business sites and online stores with Razorpay payments. Built for phones first, with your location, services and WhatsApp easy to find.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="tag tag-hl">Landing Pages</span>
+          <span class="tag tag-mut">E-commerce</span>
+        </div>
+      </div>
+      <div class="svc-card p-8 reveal reveal-delay-2">
+        <div class="svc-ghost">02</div>
         <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10"/><path d="M12 20V4"/><path d="M20 20v-7"/></svg></div>
         <h3 class="font-display text-2xl font-bold mb-3" style="color:#1C1814;">BI Dashboards</h3>
         <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:1.5rem;">Live KPI dashboards pulling from your ERP, Excel, or GST portal. See sales, inventory, collections, and agent performance at a glance — no more manual MIS.</p>
@@ -465,28 +498,18 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
           <span class="tag tag-mut">Multi-branch</span>
         </div>
       </div>
-      <div class="svc-card p-8 reveal reveal-delay-2">
-        <div class="svc-ghost">02</div>
-        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13h6l-1 8 8-10h-6l1-8z"/></svg></div>
-        <h3 class="font-display text-2xl font-bold mb-3" style="color:#1C1814;">Workflow Automation</h3>
-        <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:1.5rem;">Automate daily reports, WhatsApp alerts, invoice generation, and data entry. Tasks that take hours done in seconds — every day, without you lifting a finger.</p>
-        <div class="flex flex-wrap gap-2">
-          <span class="tag tag-hl">Python Scripts</span>
-          <span class="tag tag-mut">WhatsApp Bots</span>
-          <span class="tag tag-mut">Scheduled Jobs</span>
-        </div>
-      </div>
     </div>
 
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
       <div class="svc-card p-7 reveal reveal-delay-1">
         <div class="svc-ghost">03</div>
-        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></div>
-        <h3 class="font-display text-xl font-bold mb-3" style="color:#1C1814;">Website Design</h3>
-        <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:1.25rem;">Professional business websites built to convert — landing pages, service sites, and full e-commerce stores with Razorpay.</p>
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13h6l-1 8 8-10h-6l1-8z"/></svg></div>
+        <h3 class="font-display text-xl font-bold mb-3" style="color:#1C1814;">Workflow Automation</h3>
+        <p style="color:var(--muted);font-size:14px;line-height:1.75;margin-bottom:1.25rem;">Automate daily reports, WhatsApp alerts, invoice generation, and data entry. Tasks that take hours done in seconds — every day, without you lifting a finger.</p>
         <div class="flex flex-wrap gap-2">
-          <span class="tag tag-hl">Landing Pages</span>
-          <span class="tag tag-mut">E-commerce</span>
+          <span class="tag tag-hl">Python Scripts</span>
+          <span class="tag tag-mut">WhatsApp Bots</span>
+          <span class="tag tag-mut">Scheduled Jobs</span>
         </div>
       </div>
       <div class="svc-card p-7 reveal reveal-delay-2">
@@ -829,20 +852,20 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
     <div class="mb-12 reveal">
       <span class="badge badge-light mb-4">Transparent Pricing</span>
       <h2 class="font-display text-4xl md:text-5xl font-bold mb-4" style="color:#1C1814;">Honest prices, no surprises</h2>
-      <p style="color:var(--muted);max-width:480px;line-height:1.75;">All prices in INR. ₹5k upfront + balance on delivery. Monthly retainer optional — cancel anytime.</p>
+      <p style="color:var(--muted);max-width:480px;line-height:1.75;">All prices in INR. Monthly retainer optional — cancel anytime.</p>
     </div>
 
-    <div class="flex flex-wrap gap-2 mb-10 p-2 rounded-full w-fit reveal" style="background:#FFFFFF;border:1px solid rgba(28,24,20,.08);">
-      <button class="ptab-btn active" data-tab="dashboards">Dashboards</button>
+    <div class="ptab-bar flex flex-wrap gap-2 mb-10 p-2 rounded-full w-fit reveal" style="background:#FFFFFF;border:1px solid rgba(28,24,20,.08);">
+      <button class="ptab-btn active" data-tab="websites">Websites</button>
+      <button class="ptab-btn" data-tab="dashboards">Dashboards</button>
       <button class="ptab-btn" data-tab="automation">Automation</button>
-      <button class="ptab-btn" data-tab="websites">Websites</button>
       <button class="ptab-btn" data-tab="software">Software</button>
       <button class="ptab-btn" data-tab="media">Media</button>
       <button class="ptab-btn" data-tab="academy">Academy</button>
     </div>
 
     <!-- Dashboards -->
-    <div class="ptab-pane active" id="tab-dashboards">
+    <div class="ptab-pane" id="tab-dashboards">
       <div class="grid md:grid-cols-2 gap-6 mb-6">
         <div class="pc-plain reveal reveal-delay-1">
           <span class="badge badge-light mb-4">Starter</span>
@@ -913,7 +936,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
     </div>
 
     <!-- Websites -->
-    <div class="ptab-pane" id="tab-websites">
+    <div class="ptab-pane active" id="tab-websites">
       <div class="grid md:grid-cols-3 gap-5 mb-6">
         <div class="pc-plain reveal reveal-delay-1">
           <span class="badge badge-light mb-4">Landing Page</span>
@@ -925,7 +948,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
             <div class="fr"><span class="chk">✓</span><span>Contact form</span></div>
             <div class="fr"><span class="chk">✓</span><span>WhatsApp chat button</span></div>
           </div>
-          <a href="#contact" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
+          <a href="https://wa.me/917358182892?text=Hi%2C%20I%20am%20interested%20in%20the%20Landing%20Page%20package%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
         </div>
         <div class="pc-feat reveal reveal-delay-2">
           <span class="badge badge-dark mb-4">Business Site</span>
@@ -938,7 +961,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
             <div class="fr"><span class="chk">✓</span><span>Basic SEO setup</span></div>
             <div class="fr"><span class="chk">✓</span><span>2 rounds of revisions</span></div>
           </div>
-          <a href="#contact" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
+          <a href="https://wa.me/917358182892?text=Hi%2C%20I%20am%20interested%20in%20the%20Business%20Site%20package%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
         </div>
         <div class="pc-plain reveal reveal-delay-3">
           <span class="badge badge-ink mb-4">E-commerce</span>
@@ -951,7 +974,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
             <div class="fr"><span class="chk">✓</span><span>Order management</span></div>
             <div class="fr"><span class="chk">✓</span><span>Inventory alerts</span></div>
           </div>
-          <a href="#contact" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
+          <a href="https://wa.me/917358182892?text=Hi%2C%20I%20am%20interested%20in%20the%20E-commerce%20package%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="btn-g block text-center py-3 rounded-full font-semibold text-sm">Enquire</a>
         </div>
       </div>
       <div class="pc-plain reveal">
@@ -1116,19 +1139,19 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
   <div class="max-w-4xl mx-auto px-6 md:px-10 text-center relative z-10">
     <span class="badge badge-dark mb-6">Free · No Commitment</span>
     <h2 class="font-display font-bold mb-6 reveal" style="font-size:clamp(2rem,5vw,4rem);color:var(--paper);line-height:1.1;">
-      Ready to stop guessing<br>and start knowing?
+      Ready to get your<br>business online?
     </h2>
     <p style="color:rgba(250,247,242,.55);font-size:1.1rem;max-width:480px;margin:0 auto 2.5rem;line-height:1.75;" class="reveal">
-      Book a free 30-minute audit. We'll map your workflow, find the biggest bottleneck, and tell you honestly what it would take to fix it.
+      Tell us about your business and get a free website quote. Need a dashboard or automation instead? Ask for a free 30-minute audit.
     </p>
     <div class="flex flex-col sm:flex-row gap-4 justify-center reveal">
-      <a href="mailto:jkrsolutions98@gmail.com?subject=Free%20Audit%20Request&body=Hi%2C%20I%27d%20like%20to%20book%20a%20free%20audit%20call." class="btn-g inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-base">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-        Send an Email
-      </a>
-      <a href="https://wa.me/917358182892?text=Hi%2C%20I%27d%20like%20a%20free%20audit%20from%20JKR%20Solutions." class="btn-dark-o inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-base">
+      <a href="https://wa.me/917358182892?text=Hi%2C%20I%27d%20like%20a%20free%20website%20quote%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="btn-g inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-base">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-11.8 7.8L3 21l1.8-6.1A8.5 8.5 0 1 1 21 11.5z"/></svg>
         WhatsApp Us
+      </a>
+      <a href="mailto:jkrsolutions98@gmail.com?subject=Free%20Quote%20Request&body=Hi%2C%20I%27d%20like%20to%20get%20a%20free%20quote." class="btn-dark-o inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-base">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        Send an Email
       </a>
       <a href="tel:+917358182892" class="btn-dark-o inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-base">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1148,14 +1171,14 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
           <svg class="brand-mark" viewBox="0 0 1762 2048" style="height:22px;"><use href="#k-mark"/></svg>
           JKR Solutions
         </div>
-        <p style="color:rgba(250,247,242,.3);font-size:13px;line-height:1.75;">Dashboards, automation, software, and media tools for growing Indian businesses.</p>
+        <p style="color:rgba(250,247,242,.3);font-size:13px;line-height:1.75;">Websites, dashboards, automation, and software for growing Indian businesses.</p>
       </div>
       <div>
         <div style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(250,247,242,.25);margin-bottom:16px;">Services</div>
         <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;">
+          <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Website Design</a></li>
           <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">BI Dashboards</a></li>
           <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Workflow Automation</a></li>
-          <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Website Design</a></li>
           <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Custom Software</a></li>
           <li><a href="#services" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Content &amp; Media</a></li>
         </ul>
@@ -1174,7 +1197,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
           <li><a href="mailto:jkrsolutions98@gmail.com" class="foot-link" style="color:rgba(250,247,242,.45);font-size:13px;text-decoration:none;word-break:break-all;">jkrsolutions98@gmail.com</a></li>
           <li><a href="tel:+917358182892" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">+91 73581 82892</a></li>
           <li><span style="color:rgba(250,247,242,.4);font-size:14px;">Chennai, Tamil Nadu</span></li>
-          <li><a href="#contact" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Book a Free Audit →</a></li>
+          <li><a href="#contact" class="foot-link" style="color:rgba(250,247,242,.45);font-size:14px;text-decoration:none;">Get a Free Quote →</a></li>
         </ul>
       </div>
     </div>
@@ -1184,6 +1207,11 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
     </div>
   </div>
 </footer>
+
+<a href="https://wa.me/917358182892?text=Hi%2C%20I%27d%20like%20a%20free%20website%20quote%20from%20JKR%20Solutions.%20My%20business%20is%3A%20" class="wa-float" aria-label="Chat with JKR Solutions on WhatsApp">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-11.8 7.8L3 21l1.8-6.1A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  <span>WhatsApp</span>
+</a>
 
 <script>
 /* ═══ MARQUEE ═══ */
